@@ -19,7 +19,7 @@ class _DashBoardScreenState extends State<DashBoardScreen> {
     final vehicalProvider = context.watch<VehicalProvider>();
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.red.shade900,
+        backgroundColor: Colors.red,
         title: Text(
           "DashBoard",
           style: TextStyle(fontWeight: FontWeight.w600, fontSize: 22),
